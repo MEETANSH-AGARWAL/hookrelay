@@ -32,7 +32,7 @@ public class Client {
     @Column(nullable = false,updatable = false,name= "created_at")
     private Instant createdAt;
 
-//    didnt now why it added and what is the reason of it just find out with time
+//    didn't know why it added and what is the reason of it just find out with time
     @PrePersist
     protected void onCreate(){
         this.createdAt = Instant.now();
